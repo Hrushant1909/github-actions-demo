@@ -65,4 +65,4 @@ jobs:
       - name: Verify Deployment
         run: |
           sleep 5
-          curl --fail http://localhost:8080/hello
+          curl --fail http://localhost:8080/api/devops/hello
