@@ -19,7 +19,7 @@ class DevOpsServiceTest {
 
         String response = devOpsService.sayHello();
 
-        assertEquals("Hello DevOps Engineer", response);
+        assertEquals("Hello DevOps Engineer from Hrushant", response);
     }
 
     @Test
