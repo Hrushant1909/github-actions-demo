@@ -8,8 +8,10 @@ on:
 jobs:
 
   test:
+    strategy:
+      matrix: 
+        java: [17,21,24]
     runs-on: ubuntu-latest
-
     steps:
 
       - name: Checkout Code
